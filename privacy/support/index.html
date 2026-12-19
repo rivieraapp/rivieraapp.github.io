@@ -24,7 +24,7 @@
 </head>
 <body>
 <h1>Riviera — Support</h1>
-<p class="updated">Last updated: 3 December 2026</p>
+<p class="updated">Last updated: 19 December 2026</p>
 <p class="lang"><a href="../ro/support/" hreflang="ro" lang="ro">Citește în limba română</a></p>
 
 <p>Riviera is an independent, unofficial companion app for Renault connected cars, made by an individual developer.
@@ -54,10 +54,11 @@ app with the same details. If your My Renault account was created outside Europe
 
 <h3>Why does my car's data not update every minute?</h3>
 <p>Riviera reads your car through Renault's servers, which limit how often an account may ask. To stay inside those
-limits, Riviera makes at most 45 automatic reads an hour, and the <em>Refresh Car Data</em> action in Shortcuts runs at
+limits, Riviera makes at most 45 automatic reads an hour, its widgets included, and the <em>Refresh Car Data</em> action in Shortcuts runs at
 most once every 10 minutes. If Renault answers that there were too many requests, automatic refresh pauses for
-15 minutes. Pulling down on the Dashboard asks Renault for the latest reading, at most once every 30 seconds. The car also needs a mobile signal,
+15 minutes and the widgets stop asking for up to 6 hours. The car also needs a mobile signal,
 and a reading from a car that is asleep can take a few minutes to arrive.</p>
+<p>Pulling down does not ask Renault for a new reading: Riviera reads the car by itself while it is open, after you sign in and, with the app closed, in the background and from its <em>Parking Location</em>, <em>Fuel Level</em> and <em>Remaining Range</em> widgets, less often while the car is asleep. With the app closed, this needs Background App Refresh on for Riviera and Low Power Mode off, and the widgets do not ask between 23:00 and 06:00.</p>
 
 <h3>Can I try Riviera without a Renault car?</h3>
 <p>Yes. On the sign-in screen, tap <em>Try it with a sample car</em>. Demo Mode shows one fictional plug-in hybrid with sample
@@ -82,7 +83,7 @@ in the My Renault app too. If Riviera does not know your tank size, the fuel lev
 (see "How to report a problem" below) so it can be looked at.</p>
 
 <h3>Why can't I lock or unlock the car from the app?</h3>
-<p>Renault's connected-car service offers no remote lock or unlock command for any model, so Riviera only reads the
+<p>Riviera doesn't lock or unlock the car; it only shows the
 lock state, where the car reports it. Riviera never sends a lock or unlock request.</p>
 
 <h2>How to report a problem</h2>
